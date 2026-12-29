@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "SakuScan",
+    "slug": "sakuscan",
+    "version": "1.2.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F8F7F4"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.sakuscan.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Izinkan SakuScan mengakses kamera untuk memindai barcode produk."
+      }
+    },
+    "android": {
+      "package": "com.sakuscan.app",
+      "versionCode": 3,
+      "adaptiveIcon": {
+        "backgroundColor": "#ECFDF3",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Izinkan SakuScan mengakses kamera untuk memindai barcode produk.",
+          "recordAudioAndroid": false
+        }
+      ]
+    ],
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
